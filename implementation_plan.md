@@ -37,12 +37,13 @@ Create a modern, corporate website for DataLink using Next.js 14. The site will 
 ## Phase 1: Project Setup
 - [ ] Initialize Next.js app: `npx create-next-app@latest . --typescript --tailwind --eslint`
 - [ ] Initialize shadcn/ui: `npx shadcn-ui@latest init`
-- [ ] Install dependencies: `framer-motion`, `lucide-react`, `@studio-freight/react-lenis`
+- [ ] Install dependencies: `framer-motion`, `lucide-react`, `@studio-freight/react-lenis`, `next-themes`
 - [ ] Configure `tailwind.config.ts` with the provided color palette.
 - [ ] Add shadcn components: `button`, `card`, `input`, `textarea`, `sheet` (for mobile menu), `navigation-menu`.
 
 ## Phase 2: Core Components
-- [ ] **Layout**: `app/layout.tsx` with `Navbar`, `Footer`, and `Lenis` wrapper.
+- [ ] **Layout**: `app/layout.tsx` with `Navbar`, `Footer`, `Lenis`, and `ThemeProvider`.
+- [ ] **Theme Toggle**: Switch between Light (Corporate) and Dark (Future Tech) modes.
 - [ ] **Navbar**: Sticky, glassmorphism effect, responsive mobile drawer.
 - [ ] **Footer**: 4-column layout with quick links and contact info.
 - [ ] **UI Elements**:

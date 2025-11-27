@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ModeToggle } from "@/components/mode-toggle";
 
 export function Navbar() {
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -40,8 +41,9 @@ export function Navbar() {
                         ))}
                     </div>
 
-                    {/* CTA Button (Desktop) */}
-                    <div className="hidden md:block">
+                    {/* CTA Button & Theme Toggle (Desktop) */}
+                    <div className="hidden md:flex items-center gap-4">
+                        <ModeToggle />
                         <Button
                             asChild
                             className="bg-gradient-to-r from-primary to-accent hover:opacity-90 transition-opacity"
@@ -51,13 +53,16 @@ export function Navbar() {
                     </div>
 
                     {/* Mobile Menu Button */}
-                    <button
-                        onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                        className="md:hidden p-2 text-foreground"
-                        aria-label="Toggle menu"
-                    >
-                        {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-                    </button>
+                    <div className="flex items-center gap-4 md:hidden">
+                        <ModeToggle />
+                        <button
+                            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                            className="p-2 text-foreground"
+                            aria-label="Toggle menu"
+                        >
+                            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+                        </button>
+                    </div>
                 </div>
             </div>
 
